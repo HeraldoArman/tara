@@ -1,7 +1,7 @@
 # tara
 
 > 🏆 **Top 5 — [SEA x OpenAI Hackathon ID](https://seaxopenai-hackathon-id.sea.com/)**
-> Granted GPT Pro: US$100 for one year (US$3,600 total value)
+> Granted GPT Pro: US$200 for one year (US$7,200 total value)
 
 tara guides technicians through reviewed SOPs and preserves the evidence, attempts,
 deviations and reviews behind every completed work order. The workspace uses
